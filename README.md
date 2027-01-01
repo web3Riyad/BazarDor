@@ -88,8 +88,8 @@ public/            # Static assets (hero image, icons)
 
 ## 🌐 Live Demo & Source Code
 
-- **Live URL:** https://github.com/web3Riyad/BazarDor
-- **GitHub Repository:** https://bazardor-ecru-five.vercel.app/
+- **Live URL:** https://bazardor-ecru-five.vercel.app/
+ 
 
 ---
 

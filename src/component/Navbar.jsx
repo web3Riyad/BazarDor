@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import NavLink from "./NavLink";
 import AuthButton from "./AuthButton";
@@ -26,13 +25,21 @@ const Navbar = () => {
           {/* Left: Brand Logo & Subtitle */}
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-11 h-11 sm:w-12 sm:h-12 bg-emerald-700 rounded-2xl flex items-center justify-center p-2 shadow-xs group-hover:bg-emerald-800 transition-colors">
-              <Image
-                src="/logo-icon.png"
-                alt="বাজার দর"
-                width={30}
-                height={30}
-                className="object-contain"
-              />
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                className="w-6 h-6 sm:w-7 sm:h-7"
+                fill="none"
+                stroke="#ffffff"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M2 3h3l2.6 11.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6" />
+                <circle cx="9.5" cy="20" r="1.5" fill="#ffffff" stroke="none" />
+                <circle cx="18.5" cy="20" r="1.5" fill="#ffffff" stroke="none" />
+              </svg>
             </div>
             <div>
               <h1 className="text-lg sm:text-xl font-bold text-gray-900 leading-tight">

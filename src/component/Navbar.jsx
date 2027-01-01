@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import NavLink from "./NavLink";
 import AuthButton from "./AuthButton";
+import ThemeToggle from "./ThemeToggle";
 
 const Navbar = () => {
   let banglaDate = "মঙ্গলবার, ৬ অক্টোবর, ২০২৬";
@@ -43,8 +44,11 @@ const Navbar = () => {
             </div>
           </Link>
 
-          {/* Right: Auth User Profile OR Sign In / Sign Up */}
-          <AuthButton />
+          {/* Right: Theme Toggle + Auth User Profile OR Sign In / Sign Up */}
+          <div className="flex items-center gap-2 sm:gap-3">
+            <ThemeToggle />
+            <AuthButton />
+          </div>
 
         </div>
       </div>
